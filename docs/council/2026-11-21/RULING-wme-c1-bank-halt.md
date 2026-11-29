@@ -808,3 +808,41 @@ That means a fresh parity, the deadline from this cycle's pass, the guard dry-ru
 changes, `verify-e2` is re-run (same_code). The job runs it before E2 and stops if it fails.
 
 **6.** The diagnosis is reported as soon as it is available.
+
+### Addendum 18, approval (29 Nov 2026)
+
+**Diagnosis (accepted).** The defect is a code defect in `serve_e2.env_for`.
+- The cached Env was keyed on (library, dev_base, fit) digests, but the fit was loaded only when `need_fit` was true.
+- The controller-side reader arms send the full unit args (fit included) on their `describe` / `dev_eval` /
+  `theta_of` sub-requests with `need_fit=False`.
+- After the chunk canary's release (v3c), `fugu_team:14` was the first request to rebuild the Env. It cached a fit-less
+  Env under the fit key, and `wm_greedy:14` failed at `e2arms.py:347` (`env.fitted["wm"]` on None).
+
+No arm can run silently on a fit-less Env:
+- wm_e, statnn, field_ranked and wm_greedy all subscript `env.fitted`;
+- the other arms and the reader handlers do not read the fit, support, q_hat or mode.
+
+The later stages send no fit.
+
+**Fix approved: v3d, commit `d19850a` on `fix/wme-c1-e2-release`.**
+- `env_for` loads the fit whenever the key carries a fit digest.
+- It refuses (`E2EnvMismatch`) a fit-using request without a fit, and a cached Env whose fit state differs from its
+  key.
+
+**Evidence.**
+- `tests/test_wme_c1_v3d.py`: 16 tests. They include the exact run19 sequence and the bitwise identity of the reader
+  handlers on fit-less and fitted Envs, which keeps the already-eligible reader units valid.
+- On the unfixed code 14 fail and 2 pass (the 2 that pass are independent of the fix by design).
+- The c1 suite: 298 passed, 1 skipped, and 1 failed. The failure is the known k1 panel-file tripwire, which is the same
+  on the unfixed checkout.
+- ruff is clean on the c1 sources and tests.
+- The drill passes on the committed tree (`wme-c1-drill-v3d-2026-11-29.json`).
+- Fit-load cost: about 0.03 s per Env rebuild (1.1 s cold).
+
+**Next steps.**
+- Merge to main.
+- `record-repair e2:wm_greedy:14 --cause code_defect_crash` citing this addendum, then `resolve-incident 4634`. The
+  failed attempt counts (1 used), and the retry counts toward the 3 (N1).
+- run20: the run19 design on the merged commit (fresh 2×H100 parity, deadline from this cycle's pass, guard dry-run on
+  the real ledger, key check), with `verify-e2` as a job step that must pass (bitwise, timing fields excluded) before
+  E2 starts, else the job stops.
