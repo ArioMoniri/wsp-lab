@@ -70,11 +70,24 @@ def _c1_manifest(rt):
     return json.loads((rt.cfg.bank_panel / "manifest.json").read_text())
 
 
+class E2EnvMismatch(RuntimeError):
+    """The E2 Env's fit state does not match its key or the request (addendum 18): fail loudly, never by order."""
+
+
 def env_for(rt, args, ctx, need_fit=True):
+    """The resident E2 Env for the request's inputs, cached by (library, dev_base, fit) digests.
+
+    run19 halt (v3d, RULING-wme-c1-bank-halt addendum 18): the cached Env is a function of its key alone. The fit is
+    loaded whenever the key carries a fit digest, whatever ``need_fit`` says; ``need_fit`` only states what the
+    request requires. Refuses (``E2EnvMismatch``) a request that needs the fit when its args carry none, and a cached
+    Env whose fit state differs from its key."""
     from wsp.wm.c1 import e2arms as EA
     from wsp.wm.c1 import e2ops as EO
 
     key = (args["library_sha256"], args["dev_base_sha256"], args.get("fit_sha256"))
+    keyed_fit = key[2] is not None
+    if need_fit and not keyed_fit:
+        raise E2EnvMismatch("a fit-using E2 request carries no fit input (fit_sha256 / fit_file)")
     st = getattr(rt, "_e2", None) or E2State()
     rt._e2 = st
     if st.key != key:
@@ -90,7 +103,10 @@ def env_for(rt, args, ctx, need_fit=True):
         world = EO.DevWorld(m, _dev_items(rt), base, lib, check=ctx.check)
         fitted = support = q = None
         mode = "ranks"
-        if need_fit and args.get("fit_file"):
+        # v3d: before, the fit was loaded only if ``need_fit``; a reader-arm sub-request (need_fit=False, full unit
+        # args) arriving first after a release cached a fit-less Env under the fit key, and the next fit-using arm
+        # failed on ``env.fitted[...]`` (e2:wm_greedy:14)
+        if keyed_fit:
             fit = pickle.loads(_verified(args["fit_file"], args["fit_sha256"]).read_bytes())
             fitted, support, q, mode = fit["fitted"], fit["support"], fit["q_hat"], fit["mode"]
         _, e2_items, _ = rt.shard_items()
@@ -98,6 +114,11 @@ def env_for(rt, args, ctx, need_fit=True):
             m, world, lib, rt.rcache(), fitted, support, q, mode, _c1_manifest(rt), e2_items
         )
         st.world, st.key = world, key
+    if (st.env.fitted is not None) != keyed_fit:
+        raise E2EnvMismatch(
+            f"cached E2 Env fit state ({'fitted' if st.env.fitted is not None else 'no fit'}) does not match its key "
+            f"({'fit ' + key[2][:12] if keyed_fit else 'no fit'})"
+        )
     st.world.check = ctx.check
     st.world.tick = ctx.tick  # §II.31.8 R7: CPU-kind progress heartbeat
     st.env.tick = ctx.tick
