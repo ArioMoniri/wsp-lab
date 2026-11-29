@@ -1,6 +1,6 @@
 {
  "all_pass": true,
- "commit": "10075d987b4ce7d6c45fdf65a4218929606c19ce",
+ "commit": "d19850a157c7762451004b803038f1b6484cc884",
  "label": "wme-c1 CPU deployment drill (fixtures; engineering only; not confirmatory)",
  "log": {
   "records": 119,
@@ -64,7 +64,7 @@
    "second_relaunch_refused": true
   },
   "F_reconcile": {
-   "added_gpu_h": 3.994447790781657,
+   "added_gpu_h": 3.994447874493069,
    "pass": true
   },
   "G_fresh_replay_detects_change": {
@@ -125,5 +125,5 @@
    "pass": true
   }
  },
- "tracked_tree_clean": false
+ "tracked_tree_clean": true
 }
