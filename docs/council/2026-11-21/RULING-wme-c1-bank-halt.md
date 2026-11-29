@@ -718,3 +718,46 @@ Further tests on synthetic inputs:
   21:17:52Z. The report message went out at about 21:18–21:20Z.
 - A stall alarm is added: if the chain is stopped and no report has been marked sent within 30 min, an independent
   waiter wakes the operator.
+
+## Addendum 17 (29 Nov 2026): run18, the incident halt at `e2:scripted_reader:14` (transport fault); run19
+
+**Input.** `docs/reviews/wme/wme-c1-run-stop-e2-transport-sr14-2026-11-29.md`, on branch `run/wme-c1-run18`.
+
+**Event.**
+- `e2:scripted_reader:14`, attempt a1 (study seq 4399), ran for 809.0 s.
+- Then one SSH call to the main instance failed: `TransportError: ssh exit 255: Connection timed out during banner
+  exchange`.
+- The controller opened the run-health incident `worker_error` (seq 4400, 29 Nov 02:07:57Z). It recorded the attempt as
+  failed with cause `infrastructure` (seq 4401–4402).
+- The runguard refused the next unit (HealthHalt), and the run18 job stopped at E2 (rc 1, 02:07:58Z).
+- This is not an addendum-16 event: there was no re-price, no defect and no stall.
+- The operator's closing canary passed at 02:10:33Z. The instance was terminated, confirmed by the dead-man at 02:11:48Z,
+  and reconciled (epoch 83).
+- At the stop: 158 of 264 E2 units eligible, charged 81.182 GPU-h-eq, cap 128.386, 5 re-price records, no R8 record.
+
+**Diagnosis.** A transient SSH transport fault: the instance answered normally about 2.5 min after the timeout. There
+is no GPU, OOM, worker or workload fault.
+
+**1.** The diagnosis is accepted. The failed attempt keeps its registered technical cause `infrastructure` and counts
+(1 used, 2 left). Nothing is redrawn.
+
+**2.** Incident 4400 is resolved with the existing `resolve-incident` command, citing this addendum (resolution seq
+4413).
+- No record-repair is added. `infrastructure` is a registered technical cause (`RG.TECHNICAL_CAUSES`), so the guard's
+  retry rule already licenses the retry.
+- `record-repair` applies only to a failure with no registered technical cause.
+
+**3.** The run18 evidence and this addendum are committed on `run/wme-c1-run18` and merged to main at this boundary,
+before the run19 bundle is built, so that the run19 parity binds to it.
+
+**4.** The relaunch is run19, with exactly the run18 design:
+- one autonomous job: a fresh 2×H100 SXM5 parity (no reuse);
+- a 6-h parity-to-main deadline, computed from this cycle's parity pass;
+- main pre-check, guard, up main, resume, repair-field, key check, e2, sbon, designate;
+- the HOLD for `go_sealed`, then sealed, gen and ste;
+- the same addendum-16 guard with the existing 5 re-price records, the stall alarm and the in-flight fix;
+- the guard dry-run against the real ledger before the main launch.
+
+There are no other changes. The run17 and run18 relaunch overheads are computed and reported in the E2-start report.
+
+**5.** Reporting is unchanged: parity start, E2 start, any event, charged 110 and 120, R8, E2 done and the HOLD.
