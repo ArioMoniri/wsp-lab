@@ -761,3 +761,50 @@ before the run19 bundle is built, so that the run19 parity binds to it.
 There are no other changes. The run17 and run18 relaunch overheads are computed and reported in the E2-start report.
 
 **5.** Reporting is unchanged: parity start, E2 start, any event, charged 110 and 120, R8, E2 done and the HOLD.
+
+## Addendum 18 (29 Nov 2026): run19, the incident halt at `e2:wm_greedy:14` (worker error, no registered cause)
+
+**Input.** `docs/reviews/wme/wme-c1-run-stop-e2-worker-wmgreedy14-2026-11-29.md`, on branch `run/wme-c1-run19`.
+
+**Event.**
+- `e2:wm_greedy:14` (study seq 4633) failed after 9.4 s with `WorkerError: TypeError: 'NoneType' object is not
+  subscriptable`. The cause is null and no traceback was kept.
+- The run-health incident `worker_error` was opened (seq 4634, 29 Nov 05:04:49Z). The runguard halted E2.
+- A chunk canary (seq 4619) came two units earlier, and the reader-arm unit `fugu_team:14` ran in between.
+- The closing canary passed. The instance was terminated and reconciled at 05:08:45Z.
+- At the stop: 161 of 264 E2 units eligible, charged 84.399 GPU-h-eq, cap 128.386, 5 re-price records, no R8 record.
+
+**Operator hypothesis (unverified at the time of this ruling).** The pattern resembles addendum 13 (incident 2868):
+state released by the canary and reused by the next model-using unit.
+
+**1. Diagnosis.**
+- A code reading and a local reproduction are both authorised. The reproduction may run on CPU or the local GPU
+  (≤ 16 GB, with a toy or tiny stand-in model), in a separate worktree, never the run checkout.
+- Find the exact line and the object that is None.
+- Reproduce the sequence: model-using E2 unit → chunk canary (release) → reader-arm unit → `wm_greedy` unit. Compare it
+  with addendum 13 and v3c.
+- Check every other E2 arm, and the later stages (S-BoN, designate, sealed, gen, ste), for the same pattern after a
+  release.
+- No outcome fields are read.
+
+**2. Fix.** If this is a code defect, it is fixed test-first on a new branch from main:
+- tests that fail on the current code and pass with the fix, including the exact sequence above;
+- the c1 suite green, ruff clean, and the drill.
+
+The diff is reported to the chair before merging. There is no merge or launch without the chair's approval. If it is
+not a code defect, the operator reports what it is and stops.
+
+**3. Attempt.**
+- The failed attempt counts: 1 used, 2 left.
+- After the fix is approved: `record-repair` with cause `code_defect_crash` citing this addendum, then
+  `resolve-incident 4634`.
+- The retry counts toward the 3 (N1).
+
+**4. Evidence.** The stop report, the run19 checkout record and the l19 / l19m pre-checks are committed now, at this
+boundary, and merged to main.
+
+**5. Relaunch.** Only after the fix is approved and merged: run20, with the run19 design unchanged except the new commit.
+That means a fresh parity, the deadline from this cycle's pass, the guard dry-run and the key check. Because `src/`
+changes, `verify-e2` is re-run (same_code). The job runs it before E2 and stops if it fails.
+
+**6.** The diagnosis is reported as soon as it is available.

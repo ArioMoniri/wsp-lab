@@ -1,0 +1,44 @@
+{
+ "label": "wme-c1 run19 checkout record (RULING-wme-c1-bank-halt addenda 11-17; P2 evidence)",
+ "checkout_path": ".worktrees/run/wme-c1-run10 (the fixed run10 checkout path, recreated fresh)",
+ "commit": "2127fd47da6a133f6f0c1f9f2498a4e2afc3d112",
+ "branch": "run/wme-c1-run19",
+ "tracked_tree_clean": true,
+ "links": {
+  ".venv": "<repo>/.venv",
+  "data": "<repo>/data"
+ },
+ "bundle": "8eee85895c7737680be5cbd50813494c6f03770b445ff23a4578ad2e6cc6aed0",
+ "p2": "no src/ change since eeb324d (the merges since are docs-only); verify-e2 not re-run",
+ "operation": "one agent-tmux job (run19job.sh, exactly the run18 design, addendum 17 item 4): fresh 2xH100 SXM5 parity (l19, no reuse) -> 6-h parity-to-main deadline computed from this cycle's parity pass -> main pre-check (l19m) -> guard daemon -> up main -> phasel-main --resume -> repair-field -> key check -> e2 -> sbon -> designate -> hold for go_sealed (at most 25 min) -> sealed -> gen -> ste",
+ "guard": "guardd.sh as in run18 (addendum-16 watch r92v5 with the in-flight fix, dead-man error rule, 110/120 and R8 notifications, stall wake 20 min / close 25 min); stall.py job-log glob renamed to the run19 job session; dry cycles on the real ledger (DRY, and DRY+FAKE_LIVE) gave no event other than start and end",
+ "reprice_records": {
+  "file": "~/wme-c1-ops/reprice/records.jsonl (operator evidence, outside the checkout)",
+  "n": 5
+ },
+ "prelaunch_key_check": {
+  "checkout": "/home/ubuntu/projects/wsp-lab/.worktrees/run/wme-c1-run10",
+  "root": "/home/ubuntu/projects/wsp-lab/.worktrees/run/wme-c1-run10",
+  "checks": [
+   {
+    "label": "e2:wm_e:00",
+    "recomputed": "f210cf6f3b2a52bac5e4c9f7d52ec20be57353512109a6783d1db9fe7605dcdb",
+    "logged": "f210cf6f3b2a52bac5e4c9f7d52ec20be57353512109a6783d1db9fe7605dcdb",
+    "equal": true
+   },
+   {
+    "label": "e2:statnn:00",
+    "recomputed": "83f62b48176340527b4514e464b6029bed073fc7f468e25a2fbbe3bb84350a6a",
+    "logged": "83f62b48176340527b4514e464b6029bed073fc7f468e25a2fbbe3bb84350a6a",
+    "equal": true
+   },
+   {
+    "label": "e2:random:00",
+    "recomputed": "ae9fa6e40a6253a7b936b3742f3af52d95f3160c822296865df9008811b47cc6",
+    "logged": "ae9fa6e40a6253a7b936b3742f3af52d95f3160c822296865df9008811b47cc6",
+    "equal": true
+   }
+  ],
+  "pass": true
+ }
+}
