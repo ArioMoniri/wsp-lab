@@ -1,0 +1,2707 @@
+{
+ "generated_utc": "2026-11-28T18:47:40Z",
+ "sources": "Per-call process metadata for the LLM reader arms (chair request, 28 Nov). Reads only process fields:\nrounds[].usage (provider, model, seconds, tokens, truncated, refused, failure, usage_source) and rounds[].failure\nfrom each eligible payload; unit windows from health/controller_progress.jsonl (30 s throttled). No reply text,\nno gain/lcb/winner/guard/evaluated field is read.",
+ "units": [
+  {
+   "unit": "e2:fugu_team:00",
+   "unit_window_utc": [
+    "2026-11-24T02:22:35Z",
+    "2026-11-24T02:34:19Z"
+   ],
+   "logged_llm_completion_utc": [
+    [
+     "2026-11-24T02:34:19Z",
+     "thinker"
+    ]
+   ],
+   "calls_parsed": 7,
+   "calls_not_parsed": 2,
+   "rounds_failed": 2,
+   "seq_ok": 2961
+  },
+  {
+   "unit": "e2:fugu_team:01",
+   "unit_window_utc": [
+    "2026-11-24T04:12:02Z",
+    "2026-11-24T04:24:26Z"
+   ],
+   "logged_llm_completion_utc": [
+    [
+     "2026-11-24T04:17:44Z",
+     "thinker"
+    ]
+   ],
+   "calls_parsed": 7,
+   "calls_not_parsed": 2,
+   "rounds_failed": 2,
+   "seq_ok": 3043
+  },
+  {
+   "unit": "e2:fugu_team:02",
+   "unit_window_utc": [
+    "2026-11-24T09:03:42Z",
+    "2026-11-24T09:23:36Z"
+   ],
+   "logged_llm_completion_utc": [
+    [
+     "2026-11-24T09:13:48Z",
+     "verifier"
+    ]
+   ],
+   "calls_parsed": 7,
+   "calls_not_parsed": 2,
+   "rounds_failed": 2,
+   "seq_ok": 3194
+  },
+  {
+   "unit": "e2:fugu_team:03",
+   "unit_window_utc": [
+    "2026-11-24T17:07:31Z",
+    "2026-11-24T17:13:45Z"
+   ],
+   "logged_llm_completion_utc": [],
+   "calls_parsed": 5,
+   "calls_not_parsed": 3,
+   "rounds_failed": 3,
+   "seq_ok": 3361
+  },
+  {
+   "unit": "e2:fugu_team:04",
+   "unit_window_utc": [
+    "2026-11-24T18:47:48Z",
+    "2026-11-24T18:48:51Z"
+   ],
+   "logged_llm_completion_utc": [
+    [
+     "2026-11-24T18:48:19Z",
+     "thinker"
+    ]
+   ],
+   "calls_parsed": 2,
+   "calls_not_parsed": 4,
+   "rounds_failed": 4,
+   "seq_ok": 3443
+  },
+  {
+   "unit": "e2:fugu_team:05",
+   "unit_window_utc": [
+    "2026-11-28T01:41:25Z",
+    "2026-11-28T01:53:47Z"
+   ],
+   "logged_llm_completion_utc": [
+    [
+     "2026-11-28T01:41:56Z",
+     "thinker"
+    ]
+   ],
+   "calls_parsed": 3,
+   "calls_not_parsed": 3,
+   "rounds_failed": 3,
+   "seq_ok": 3668
+  },
+  {
+   "unit": "e2:fugu_team:06",
+   "unit_window_utc": [
+    "2026-11-28T04:47:52Z",
+    "2026-11-28T04:54:30Z"
+   ],
+   "logged_llm_completion_utc": [
+    [
+     "2026-11-28T04:54:30Z",
+     "thinker"
+    ]
+   ],
+   "calls_parsed": 3,
+   "calls_not_parsed": 3,
+   "rounds_failed": 3,
+   "seq_ok": 3750
+  },
+  {
+   "unit": "e2:fugu_team:07",
+   "unit_window_utc": [
+    "2026-11-28T06:51:02Z",
+    "2026-11-28T06:52:16Z"
+   ],
+   "logged_llm_completion_utc": [
+    [
+     "2026-11-28T06:51:37Z",
+     "thinker"
+    ]
+   ],
+   "calls_parsed": 3,
+   "calls_not_parsed": 4,
+   "rounds_failed": 4,
+   "seq_ok": 3832
+  },
+  {
+   "unit": "e2:fugu_team:08",
+   "unit_window_utc": [
+    "2026-11-28T09:55:14Z",
+    "2026-11-28T10:06:21Z"
+   ],
+   "logged_llm_completion_utc": [
+    [
+     "2026-11-28T09:55:47Z",
+     "verifier"
+    ],
+    [
+     "2026-11-28T10:05:50Z",
+     "thinker"
+    ],
+    [
+     "2026-11-28T10:06:21Z",
+     "thinker"
+    ]
+   ],
+   "calls_parsed": 3,
+   "calls_not_parsed": 3,
+   "rounds_failed": 3,
+   "seq_ok": 3914
+  },
+  {
+   "unit": "e2:fugu_team:09",
+   "unit_window_utc": [
+    "2026-11-28T13:12:46Z",
+    "2026-11-28T13:19:31Z"
+   ],
+   "logged_llm_completion_utc": [
+    [
+     "2026-11-28T13:13:17Z",
+     "worker"
+    ],
+    [
+     "2026-11-28T13:19:31Z",
+     "thinker"
+    ]
+   ],
+   "calls_parsed": 4,
+   "calls_not_parsed": 3,
+   "rounds_failed": 3,
+   "seq_ok": 4001
+  },
+  {
+   "unit": "e2:fugu_team:10",
+   "unit_window_utc": [
+    "2026-11-28T15:13:25Z",
+    "2026-11-28T15:19:42Z"
+   ],
+   "logged_llm_completion_utc": [
+    [
+     "2026-11-28T15:19:08Z",
+     "thinker"
+    ]
+   ],
+   "calls_parsed": 5,
+   "calls_not_parsed": 3,
+   "rounds_failed": 3,
+   "seq_ok": 4083
+  },
+  {
+   "unit": "e2:fugu_team:11",
+   "unit_window_utc": [
+    "2026-11-28T18:25:12Z",
+    "2026-11-28T18:35:37Z"
+   ],
+   "logged_llm_completion_utc": [
+    [
+     "2026-11-28T18:35:37Z",
+     "thinker"
+    ]
+   ],
+   "calls_parsed": 3,
+   "calls_not_parsed": 3,
+   "rounds_failed": 3,
+   "seq_ok": 4165
+  },
+  {
+   "unit": "e2:wsr_reader:00",
+   "unit_window_utc": [
+    "2026-11-24T02:15:29Z",
+    "2026-11-24T02:21:59Z"
+   ],
+   "logged_llm_completion_utc": [],
+   "calls_parsed": 1,
+   "calls_not_parsed": 3,
+   "rounds_failed": 3,
+   "seq_ok": 2954
+  },
+  {
+   "unit": "e2:wsr_reader:01",
+   "unit_window_utc": [
+    "2026-11-24T04:10:25Z",
+    "2026-11-24T04:11:29Z"
+   ],
+   "logged_llm_completion_utc": [
+    [
+     "2026-11-24T04:11:29Z",
+     "reader"
+    ]
+   ],
+   "calls_parsed": 0,
+   "calls_not_parsed": 4,
+   "rounds_failed": 4,
+   "seq_ok": 3036
+  },
+  {
+   "unit": "e2:wsr_reader:02",
+   "unit_window_utc": [
+    "2026-11-24T09:00:10Z",
+    "2026-11-24T09:02:20Z"
+   ],
+   "logged_llm_completion_utc": [],
+   "calls_parsed": 0,
+   "calls_not_parsed": 4,
+   "rounds_failed": 4,
+   "seq_ok": 3187
+  },
+  {
+   "unit": "e2:wsr_reader:03",
+   "unit_window_utc": [
+    "2026-11-24T17:00:42Z",
+    "2026-11-24T17:06:55Z"
+   ],
+   "logged_llm_completion_utc": [],
+   "calls_parsed": 1,
+   "calls_not_parsed": 3,
+   "rounds_failed": 3,
+   "seq_ok": 3354
+  },
+  {
+   "unit": "e2:wsr_reader:04",
+   "unit_window_utc": [
+    "2026-11-24T18:45:44Z",
+    "2026-11-24T18:46:57Z"
+   ],
+   "logged_llm_completion_utc": [
+    [
+     "2026-11-24T18:46:57Z",
+     "reader"
+    ]
+   ],
+   "calls_parsed": 0,
+   "calls_not_parsed": 4,
+   "rounds_failed": 4,
+   "seq_ok": 3436
+  },
+  {
+   "unit": "e2:wsr_reader:05",
+   "unit_window_utc": [
+    "2026-11-28T01:19:18Z",
+    "2026-11-28T01:39:55Z"
+   ],
+   "logged_llm_completion_utc": [
+    [
+     "2026-11-28T01:29:18Z",
+     "reader"
+    ]
+   ],
+   "calls_parsed": 2,
+   "calls_not_parsed": 2,
+   "rounds_failed": 2,
+   "seq_ok": 3661
+  },
+  {
+   "unit": "e2:wsr_reader:06",
+   "unit_window_utc": [
+    "2026-11-28T04:35:30Z",
+    "2026-11-28T04:47:22Z"
+   ],
+   "logged_llm_completion_utc": [
+    [
+     "2026-11-28T04:47:22Z",
+     "reader"
+    ]
+   ],
+   "calls_parsed": 2,
+   "calls_not_parsed": 2,
+   "rounds_failed": 2,
+   "seq_ok": 3743
+  },
+  {
+   "unit": "e2:wsr_reader:07",
+   "unit_window_utc": [
+    "2026-11-28T06:25:39Z",
+    "2026-11-28T06:50:31Z"
+   ],
+   "logged_llm_completion_utc": [
+    [
+     "2026-11-28T06:38:04Z",
+     "reader"
+    ]
+   ],
+   "calls_parsed": 4,
+   "calls_not_parsed": 0,
+   "rounds_failed": 0,
+   "seq_ok": 3825
+  },
+  {
+   "unit": "e2:wsr_reader:08",
+   "unit_window_utc": [
+    "2026-11-28T09:17:19Z",
+    "2026-11-28T09:53:58Z"
+   ],
+   "logged_llm_completion_utc": [],
+   "calls_parsed": 4,
+   "calls_not_parsed": 0,
+   "rounds_failed": 0,
+   "seq_ok": 3907
+  },
+  {
+   "unit": "e2:wsr_reader:09",
+   "unit_window_utc": [
+    "2026-11-28T12:54:50Z",
+    "2026-11-28T13:11:58Z"
+   ],
+   "logged_llm_completion_utc": [
+    [
+     "2026-11-28T13:00:22Z",
+     "reader"
+    ],
+    [
+     "2026-11-28T13:06:33Z",
+     "reader"
+    ]
+   ],
+   "calls_parsed": 3,
+   "calls_not_parsed": 1,
+   "rounds_failed": 1,
+   "seq_ok": 3994
+  },
+  {
+   "unit": "e2:wsr_reader:10",
+   "unit_window_utc": [
+    "2026-11-28T14:49:28Z",
+    "2026-11-28T15:12:38Z"
+   ],
+   "logged_llm_completion_utc": [],
+   "calls_parsed": 4,
+   "calls_not_parsed": 0,
+   "rounds_failed": 0,
+   "seq_ok": 4076
+  },
+  {
+   "unit": "e2:wsr_reader:11",
+   "unit_window_utc": [
+    "2026-11-28T17:53:52Z",
+    "2026-11-28T18:23:55Z"
+   ],
+   "logged_llm_completion_utc": [
+    [
+     "2026-11-28T18:13:55Z",
+     "reader"
+    ],
+    [
+     "2026-11-28T18:14:26Z",
+     "reader"
+    ]
+   ],
+   "calls_parsed": 3,
+   "calls_not_parsed": 1,
+   "rounds_failed": 1,
+   "seq_ok": 4158
+  }
+ ],
+ "calls": [
+  {
+   "unit": "e2:fugu_team:00",
+   "round": 0,
+   "call": 0,
+   "role": "thinker",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": "provider",
+   "seconds": 5.63,
+   "input_tokens": 16173,
+   "output_tokens": 348,
+   "parse": "parsed",
+   "unit_window_utc": [
+    "2026-11-24T02:22:35Z",
+    "2026-11-24T02:34:19Z"
+   ]
+  },
+  {
+   "unit": "e2:fugu_team:00",
+   "round": 0,
+   "call": 1,
+   "role": "worker",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": "provider",
+   "seconds": 2.86,
+   "input_tokens": 16503,
+   "output_tokens": 91,
+   "parse": "parsed",
+   "unit_window_utc": [
+    "2026-11-24T02:22:35Z",
+    "2026-11-24T02:34:19Z"
+   ]
+  },
+  {
+   "unit": "e2:fugu_team:00",
+   "round": 0,
+   "call": 2,
+   "role": "verifier",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": "provider",
+   "seconds": 5.11,
+   "input_tokens": 16275,
+   "output_tokens": 299,
+   "parse": "parsed",
+   "unit_window_utc": [
+    "2026-11-24T02:22:35Z",
+    "2026-11-24T02:34:19Z"
+   ]
+  },
+  {
+   "unit": "e2:fugu_team:00",
+   "round": 1,
+   "call": 0,
+   "role": "thinker",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": "provider",
+   "seconds": 5.26,
+   "input_tokens": 18866,
+   "output_tokens": 343,
+   "parse": "parsed",
+   "unit_window_utc": [
+    "2026-11-24T02:22:35Z",
+    "2026-11-24T02:34:19Z"
+   ]
+  },
+  {
+   "unit": "e2:fugu_team:00",
+   "round": 1,
+   "call": 1,
+   "role": "worker",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": "provider",
+   "seconds": 2.95,
+   "input_tokens": 15782,
+   "output_tokens": 75,
+   "parse": "parsed",
+   "unit_window_utc": [
+    "2026-11-24T02:22:35Z",
+    "2026-11-24T02:34:19Z"
+   ]
+  },
+  {
+   "unit": "e2:fugu_team:00",
+   "round": 1,
+   "call": 2,
+   "role": "verifier",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": "provider",
+   "seconds": 5.27,
+   "input_tokens": 18949,
+   "output_tokens": 411,
+   "parse": "parsed",
+   "unit_window_utc": [
+    "2026-11-24T02:22:35Z",
+    "2026-11-24T02:34:19Z"
+   ]
+  },
+  {
+   "unit": "e2:fugu_team:00",
+   "round": 1,
+   "call": 3,
+   "role": "worker",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": "provider",
+   "seconds": 2.71,
+   "input_tokens": 15980,
+   "output_tokens": 75,
+   "parse": "parsed",
+   "unit_window_utc": [
+    "2026-11-24T02:22:35Z",
+    "2026-11-24T02:34:19Z"
+   ]
+  },
+  {
+   "unit": "e2:fugu_team:00",
+   "round": 2,
+   "call": 0,
+   "role": "thinker",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": "provider",
+   "seconds": 5.24,
+   "input_tokens": 22575,
+   "output_tokens": 339,
+   "parse": "failed_before_parse:over_cap",
+   "unit_window_utc": [
+    "2026-11-24T02:22:35Z",
+    "2026-11-24T02:34:19Z"
+   ]
+  },
+  {
+   "unit": "e2:fugu_team:00",
+   "round": 3,
+   "call": 0,
+   "role": "thinker",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": null,
+   "seconds": 0,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "parse": "not_called:over_cap_precheck",
+   "unit_window_utc": [
+    "2026-11-24T02:22:35Z",
+    "2026-11-24T02:34:19Z"
+   ]
+  },
+  {
+   "unit": "e2:fugu_team:01",
+   "round": 0,
+   "call": 0,
+   "role": "thinker",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": "provider",
+   "seconds": 5.24,
+   "input_tokens": 17020,
+   "output_tokens": 333,
+   "parse": "parsed",
+   "unit_window_utc": [
+    "2026-11-24T04:12:02Z",
+    "2026-11-24T04:24:26Z"
+   ]
+  },
+  {
+   "unit": "e2:fugu_team:01",
+   "round": 0,
+   "call": 1,
+   "role": "worker",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": "provider",
+   "seconds": 2.83,
+   "input_tokens": 17334,
+   "output_tokens": 83,
+   "parse": "parsed",
+   "unit_window_utc": [
+    "2026-11-24T04:12:02Z",
+    "2026-11-24T04:24:26Z"
+   ]
+  },
+  {
+   "unit": "e2:fugu_team:01",
+   "round": 0,
+   "call": 2,
+   "role": "verifier",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": "provider",
+   "seconds": 3.61,
+   "input_tokens": 17113,
+   "output_tokens": 190,
+   "parse": "parsed",
+   "unit_window_utc": [
+    "2026-11-24T04:12:02Z",
+    "2026-11-24T04:24:26Z"
+   ]
+  },
+  {
+   "unit": "e2:fugu_team:01",
+   "round": 1,
+   "call": 0,
+   "role": "thinker",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": "provider",
+   "seconds": 5.46,
+   "input_tokens": 21408,
+   "output_tokens": 334,
+   "parse": "parsed",
+   "unit_window_utc": [
+    "2026-11-24T04:12:02Z",
+    "2026-11-24T04:24:26Z"
+   ]
+  },
+  {
+   "unit": "e2:fugu_team:01",
+   "round": 1,
+   "call": 1,
+   "role": "worker",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": "provider",
+   "seconds": 3.39,
+   "input_tokens": 18195,
+   "output_tokens": 99,
+   "parse": "parsed",
+   "unit_window_utc": [
+    "2026-11-24T04:12:02Z",
+    "2026-11-24T04:24:26Z"
+   ]
+  },
+  {
+   "unit": "e2:fugu_team:01",
+   "round": 1,
+   "call": 2,
+   "role": "verifier",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": "provider",
+   "seconds": 3.66,
+   "input_tokens": 21517,
+   "output_tokens": 190,
+   "parse": "parsed",
+   "unit_window_utc": [
+    "2026-11-24T04:12:02Z",
+    "2026-11-24T04:24:26Z"
+   ]
+  },
+  {
+   "unit": "e2:fugu_team:01",
+   "round": 2,
+   "call": 0,
+   "role": "thinker",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": "provider",
+   "seconds": 5.34,
+   "input_tokens": 25335,
+   "output_tokens": 384,
+   "parse": "parsed",
+   "unit_window_utc": [
+    "2026-11-24T04:12:02Z",
+    "2026-11-24T04:24:26Z"
+   ]
+  },
+  {
+   "unit": "e2:fugu_team:01",
+   "round": 2,
+   "call": 1,
+   "role": "worker",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": null,
+   "seconds": 0,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "parse": "not_called:over_cap_precheck",
+   "unit_window_utc": [
+    "2026-11-24T04:12:02Z",
+    "2026-11-24T04:24:26Z"
+   ]
+  },
+  {
+   "unit": "e2:fugu_team:01",
+   "round": 3,
+   "call": 0,
+   "role": "thinker",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": null,
+   "seconds": 0,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "parse": "not_called:over_cap_precheck",
+   "unit_window_utc": [
+    "2026-11-24T04:12:02Z",
+    "2026-11-24T04:24:26Z"
+   ]
+  },
+  {
+   "unit": "e2:fugu_team:02",
+   "round": 0,
+   "call": 0,
+   "role": "thinker",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": "provider",
+   "seconds": 5.33,
+   "input_tokens": 17487,
+   "output_tokens": 342,
+   "parse": "parsed",
+   "unit_window_utc": [
+    "2026-11-24T09:03:42Z",
+    "2026-11-24T09:23:36Z"
+   ]
+  },
+  {
+   "unit": "e2:fugu_team:02",
+   "round": 0,
+   "call": 1,
+   "role": "worker",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": "provider",
+   "seconds": 2.83,
+   "input_tokens": 17808,
+   "output_tokens": 95,
+   "parse": "parsed",
+   "unit_window_utc": [
+    "2026-11-24T09:03:42Z",
+    "2026-11-24T09:23:36Z"
+   ]
+  },
+  {
+   "unit": "e2:fugu_team:02",
+   "round": 0,
+   "call": 2,
+   "role": "verifier",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": "provider",
+   "seconds": 1.75,
+   "input_tokens": 17592,
+   "output_tokens": 17,
+   "parse": "parsed",
+   "unit_window_utc": [
+    "2026-11-24T09:03:42Z",
+    "2026-11-24T09:23:36Z"
+   ]
+  },
+  {
+   "unit": "e2:fugu_team:02",
+   "round": 1,
+   "call": 0,
+   "role": "thinker",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": "provider",
+   "seconds": 5.71,
+   "input_tokens": 20808,
+   "output_tokens": 355,
+   "parse": "parsed",
+   "unit_window_utc": [
+    "2026-11-24T09:03:42Z",
+    "2026-11-24T09:23:36Z"
+   ]
+  },
+  {
+   "unit": "e2:fugu_team:02",
+   "round": 1,
+   "call": 1,
+   "role": "worker",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": "provider",
+   "seconds": 2.65,
+   "input_tokens": 17605,
+   "output_tokens": 91,
+   "parse": "parsed",
+   "unit_window_utc": [
+    "2026-11-24T09:03:42Z",
+    "2026-11-24T09:23:36Z"
+   ]
+  },
+  {
+   "unit": "e2:fugu_team:02",
+   "round": 1,
+   "call": 2,
+   "role": "verifier",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": "provider",
+   "seconds": 5.98,
+   "input_tokens": 20909,
+   "output_tokens": 426,
+   "parse": "parsed",
+   "unit_window_utc": [
+    "2026-11-24T09:03:42Z",
+    "2026-11-24T09:23:36Z"
+   ]
+  },
+  {
+   "unit": "e2:fugu_team:02",
+   "round": 2,
+   "call": 0,
+   "role": "thinker",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": "provider",
+   "seconds": 5.49,
+   "input_tokens": 24397,
+   "output_tokens": 352,
+   "parse": "parsed",
+   "unit_window_utc": [
+    "2026-11-24T09:03:42Z",
+    "2026-11-24T09:23:36Z"
+   ]
+  },
+  {
+   "unit": "e2:fugu_team:02",
+   "round": 2,
+   "call": 1,
+   "role": "worker",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": null,
+   "seconds": 0,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "parse": "not_called:over_cap_precheck",
+   "unit_window_utc": [
+    "2026-11-24T09:03:42Z",
+    "2026-11-24T09:23:36Z"
+   ]
+  },
+  {
+   "unit": "e2:fugu_team:02",
+   "round": 3,
+   "call": 0,
+   "role": "thinker",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": null,
+   "seconds": 0,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "parse": "not_called:over_cap_precheck",
+   "unit_window_utc": [
+    "2026-11-24T09:03:42Z",
+    "2026-11-24T09:23:36Z"
+   ]
+  },
+  {
+   "unit": "e2:fugu_team:03",
+   "round": 0,
+   "call": 0,
+   "role": "thinker",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": "provider",
+   "seconds": 5.06,
+   "input_tokens": 16457,
+   "output_tokens": 338,
+   "parse": "parsed",
+   "unit_window_utc": [
+    "2026-11-24T17:07:31Z",
+    "2026-11-24T17:13:45Z"
+   ]
+  },
+  {
+   "unit": "e2:fugu_team:03",
+   "round": 0,
+   "call": 1,
+   "role": "worker",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": "provider",
+   "seconds": 2.87,
+   "input_tokens": 16776,
+   "output_tokens": 83,
+   "parse": "parsed",
+   "unit_window_utc": [
+    "2026-11-24T17:07:31Z",
+    "2026-11-24T17:13:45Z"
+   ]
+  },
+  {
+   "unit": "e2:fugu_team:03",
+   "round": 0,
+   "call": 2,
+   "role": "verifier",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": "provider",
+   "seconds": 3.68,
+   "input_tokens": 16549,
+   "output_tokens": 197,
+   "parse": "parsed",
+   "unit_window_utc": [
+    "2026-11-24T17:07:31Z",
+    "2026-11-24T17:13:45Z"
+   ]
+  },
+  {
+   "unit": "e2:fugu_team:03",
+   "round": 1,
+   "call": 0,
+   "role": "thinker",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": "provider",
+   "seconds": 5.54,
+   "input_tokens": 20168,
+   "output_tokens": 347,
+   "parse": "parsed",
+   "unit_window_utc": [
+    "2026-11-24T17:07:31Z",
+    "2026-11-24T17:13:45Z"
+   ]
+  },
+  {
+   "unit": "e2:fugu_team:03",
+   "round": 1,
+   "call": 1,
+   "role": "worker",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": "provider",
+   "seconds": 2.97,
+   "input_tokens": 17066,
+   "output_tokens": 91,
+   "parse": "parsed",
+   "unit_window_utc": [
+    "2026-11-24T17:07:31Z",
+    "2026-11-24T17:13:45Z"
+   ]
+  },
+  {
+   "unit": "e2:fugu_team:03",
+   "round": 1,
+   "call": 2,
+   "role": "verifier",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": "provider",
+   "seconds": 9.15,
+   "input_tokens": 41117,
+   "output_tokens": 688,
+   "parse": "failed_before_parse:truncated",
+   "unit_window_utc": [
+    "2026-11-24T17:07:31Z",
+    "2026-11-24T17:13:45Z"
+   ]
+  },
+  {
+   "unit": "e2:fugu_team:03",
+   "round": 2,
+   "call": 0,
+   "role": "thinker",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": null,
+   "seconds": 0,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "parse": "not_called:over_cap_precheck",
+   "unit_window_utc": [
+    "2026-11-24T17:07:31Z",
+    "2026-11-24T17:13:45Z"
+   ]
+  },
+  {
+   "unit": "e2:fugu_team:03",
+   "round": 3,
+   "call": 0,
+   "role": "thinker",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": null,
+   "seconds": 0,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "parse": "not_called:over_cap_precheck",
+   "unit_window_utc": [
+    "2026-11-24T17:07:31Z",
+    "2026-11-24T17:13:45Z"
+   ]
+  },
+  {
+   "unit": "e2:fugu_team:04",
+   "round": 0,
+   "call": 0,
+   "role": "thinker",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": "provider",
+   "seconds": 10.64,
+   "input_tokens": 34512,
+   "output_tokens": 806,
+   "parse": "failed_before_parse:truncated",
+   "unit_window_utc": [
+    "2026-11-24T18:47:48Z",
+    "2026-11-24T18:48:51Z"
+   ]
+  },
+  {
+   "unit": "e2:fugu_team:04",
+   "round": 1,
+   "call": 0,
+   "role": "thinker",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": "provider",
+   "seconds": 9.8,
+   "input_tokens": 34608,
+   "output_tokens": 814,
+   "parse": "failed_before_parse:truncated",
+   "unit_window_utc": [
+    "2026-11-24T18:47:48Z",
+    "2026-11-24T18:48:51Z"
+   ]
+  },
+  {
+   "unit": "e2:fugu_team:04",
+   "round": 2,
+   "call": 0,
+   "role": "thinker",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": "provider",
+   "seconds": 6.44,
+   "input_tokens": 17134,
+   "output_tokens": 503,
+   "parse": "parsed",
+   "unit_window_utc": [
+    "2026-11-24T18:47:48Z",
+    "2026-11-24T18:48:51Z"
+   ]
+  },
+  {
+   "unit": "e2:fugu_team:04",
+   "round": 2,
+   "call": 1,
+   "role": "worker",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": "provider",
+   "seconds": 5.19,
+   "input_tokens": 17469,
+   "output_tokens": 284,
+   "parse": "parsed",
+   "unit_window_utc": [
+    "2026-11-24T18:47:48Z",
+    "2026-11-24T18:48:51Z"
+   ]
+  },
+  {
+   "unit": "e2:fugu_team:04",
+   "round": 2,
+   "call": 2,
+   "role": "verifier",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": "provider",
+   "seconds": 9.13,
+   "input_tokens": 35051,
+   "output_tokens": 723,
+   "parse": "failed_before_parse:truncated",
+   "unit_window_utc": [
+    "2026-11-24T18:47:48Z",
+    "2026-11-24T18:48:51Z"
+   ]
+  },
+  {
+   "unit": "e2:fugu_team:04",
+   "round": 3,
+   "call": 0,
+   "role": "thinker",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": null,
+   "seconds": 0,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "parse": "not_called:over_cap_precheck",
+   "unit_window_utc": [
+    "2026-11-24T18:47:48Z",
+    "2026-11-24T18:48:51Z"
+   ]
+  },
+  {
+   "unit": "e2:fugu_team:05",
+   "round": 0,
+   "call": 0,
+   "role": "thinker",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": "provider",
+   "seconds": 11.58,
+   "input_tokens": 36475,
+   "output_tokens": 892,
+   "parse": "failed_before_parse:truncated",
+   "unit_window_utc": [
+    "2026-11-28T01:41:25Z",
+    "2026-11-28T01:53:47Z"
+   ]
+  },
+  {
+   "unit": "e2:fugu_team:05",
+   "round": 1,
+   "call": 0,
+   "role": "thinker",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": "provider",
+   "seconds": 5.69,
+   "input_tokens": 17726,
+   "output_tokens": 300,
+   "parse": "parsed",
+   "unit_window_utc": [
+    "2026-11-28T01:41:25Z",
+    "2026-11-28T01:53:47Z"
+   ]
+  },
+  {
+   "unit": "e2:fugu_team:05",
+   "round": 1,
+   "call": 1,
+   "role": "worker",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": "provider",
+   "seconds": 3.87,
+   "input_tokens": 18009,
+   "output_tokens": 87,
+   "parse": "parsed",
+   "unit_window_utc": [
+    "2026-11-28T01:41:25Z",
+    "2026-11-28T01:53:47Z"
+   ]
+  },
+  {
+   "unit": "e2:fugu_team:05",
+   "round": 1,
+   "call": 2,
+   "role": "verifier",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": "provider",
+   "seconds": 4.76,
+   "input_tokens": 17825,
+   "output_tokens": 209,
+   "parse": "parsed",
+   "unit_window_utc": [
+    "2026-11-28T01:41:25Z",
+    "2026-11-28T01:53:47Z"
+   ]
+  },
+  {
+   "unit": "e2:fugu_team:05",
+   "round": 2,
+   "call": 0,
+   "role": "thinker",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": "provider",
+   "seconds": 19.31,
+   "input_tokens": 64591,
+   "output_tokens": 1370,
+   "parse": "failed_before_parse:truncated",
+   "unit_window_utc": [
+    "2026-11-28T01:41:25Z",
+    "2026-11-28T01:53:47Z"
+   ]
+  },
+  {
+   "unit": "e2:fugu_team:05",
+   "round": 3,
+   "call": 0,
+   "role": "thinker",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": null,
+   "seconds": 0,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "parse": "not_called:over_cap_precheck",
+   "unit_window_utc": [
+    "2026-11-28T01:41:25Z",
+    "2026-11-28T01:53:47Z"
+   ]
+  },
+  {
+   "unit": "e2:fugu_team:06",
+   "round": 0,
+   "call": 0,
+   "role": "thinker",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": "provider",
+   "seconds": 5.81,
+   "input_tokens": 16450,
+   "output_tokens": 299,
+   "parse": "parsed",
+   "unit_window_utc": [
+    "2026-11-28T04:47:52Z",
+    "2026-11-28T04:54:30Z"
+   ]
+  },
+  {
+   "unit": "e2:fugu_team:06",
+   "round": 0,
+   "call": 1,
+   "role": "worker",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": "provider",
+   "seconds": 8.5,
+   "input_tokens": 16731,
+   "output_tokens": 678,
+   "parse": "parsed",
+   "unit_window_utc": [
+    "2026-11-28T04:47:52Z",
+    "2026-11-28T04:54:30Z"
+   ]
+  },
+  {
+   "unit": "e2:fugu_team:06",
+   "round": 0,
+   "call": 2,
+   "role": "verifier",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": "provider",
+   "seconds": 6.29,
+   "input_tokens": 16538,
+   "output_tokens": 347,
+   "parse": "parsed",
+   "unit_window_utc": [
+    "2026-11-28T04:47:52Z",
+    "2026-11-28T04:54:30Z"
+   ]
+  },
+  {
+   "unit": "e2:fugu_team:06",
+   "round": 1,
+   "call": 0,
+   "role": "thinker",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": "provider",
+   "seconds": 11.7,
+   "input_tokens": 37690,
+   "output_tokens": 829,
+   "parse": "failed_before_parse:truncated",
+   "unit_window_utc": [
+    "2026-11-28T04:47:52Z",
+    "2026-11-28T04:54:30Z"
+   ]
+  },
+  {
+   "unit": "e2:fugu_team:06",
+   "round": 2,
+   "call": 0,
+   "role": "thinker",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": "provider",
+   "seconds": 12.62,
+   "input_tokens": 38439,
+   "output_tokens": 882,
+   "parse": "failed_before_parse:truncated",
+   "unit_window_utc": [
+    "2026-11-28T04:47:52Z",
+    "2026-11-28T04:54:30Z"
+   ]
+  },
+  {
+   "unit": "e2:fugu_team:06",
+   "round": 3,
+   "call": 0,
+   "role": "thinker",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": null,
+   "seconds": 0,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "parse": "not_called:over_cap_precheck",
+   "unit_window_utc": [
+    "2026-11-28T04:47:52Z",
+    "2026-11-28T04:54:30Z"
+   ]
+  },
+  {
+   "unit": "e2:fugu_team:07",
+   "round": 0,
+   "call": 0,
+   "role": "thinker",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": "provider",
+   "seconds": 11.72,
+   "input_tokens": 35473,
+   "output_tokens": 849,
+   "parse": "failed_before_parse:truncated",
+   "unit_window_utc": [
+    "2026-11-28T06:51:02Z",
+    "2026-11-28T06:52:16Z"
+   ]
+  },
+  {
+   "unit": "e2:fugu_team:07",
+   "round": 1,
+   "call": 0,
+   "role": "thinker",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": "provider",
+   "seconds": 5.58,
+   "input_tokens": 17341,
+   "output_tokens": 281,
+   "parse": "parsed",
+   "unit_window_utc": [
+    "2026-11-28T06:51:02Z",
+    "2026-11-28T06:52:16Z"
+   ]
+  },
+  {
+   "unit": "e2:fugu_team:07",
+   "round": 1,
+   "call": 1,
+   "role": "worker",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": "provider",
+   "seconds": 7.04,
+   "input_tokens": 17602,
+   "output_tokens": 544,
+   "parse": "parsed",
+   "unit_window_utc": [
+    "2026-11-28T06:51:02Z",
+    "2026-11-28T06:52:16Z"
+   ]
+  },
+  {
+   "unit": "e2:fugu_team:07",
+   "round": 1,
+   "call": 2,
+   "role": "verifier",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": "provider",
+   "seconds": 11.83,
+   "input_tokens": 34910,
+   "output_tokens": 824,
+   "parse": "failed_before_parse:truncated",
+   "unit_window_utc": [
+    "2026-11-28T06:51:02Z",
+    "2026-11-28T06:52:16Z"
+   ]
+  },
+  {
+   "unit": "e2:fugu_team:07",
+   "round": 2,
+   "call": 0,
+   "role": "thinker",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": "provider",
+   "seconds": 5.9,
+   "input_tokens": 17109,
+   "output_tokens": 340,
+   "parse": "parsed",
+   "unit_window_utc": [
+    "2026-11-28T06:51:02Z",
+    "2026-11-28T06:52:16Z"
+   ]
+  },
+  {
+   "unit": "e2:fugu_team:07",
+   "round": 2,
+   "call": 1,
+   "role": "worker",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": "provider",
+   "seconds": 3.34,
+   "input_tokens": 17430,
+   "output_tokens": 95,
+   "parse": "failed_before_parse:over_cap",
+   "unit_window_utc": [
+    "2026-11-28T06:51:02Z",
+    "2026-11-28T06:52:16Z"
+   ]
+  },
+  {
+   "unit": "e2:fugu_team:07",
+   "round": 3,
+   "call": 0,
+   "role": "thinker",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": null,
+   "seconds": 0,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "parse": "not_called:over_cap_precheck",
+   "unit_window_utc": [
+    "2026-11-28T06:51:02Z",
+    "2026-11-28T06:52:16Z"
+   ]
+  },
+  {
+   "unit": "e2:fugu_team:08",
+   "round": 0,
+   "call": 0,
+   "role": "thinker",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": "provider",
+   "seconds": 5.91,
+   "input_tokens": 17717,
+   "output_tokens": 308,
+   "parse": "parsed",
+   "unit_window_utc": [
+    "2026-11-28T09:55:14Z",
+    "2026-11-28T10:06:21Z"
+   ]
+  },
+  {
+   "unit": "e2:fugu_team:08",
+   "round": 0,
+   "call": 1,
+   "role": "worker",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": "provider",
+   "seconds": 3.56,
+   "input_tokens": 18003,
+   "output_tokens": 91,
+   "parse": "parsed",
+   "unit_window_utc": [
+    "2026-11-28T09:55:14Z",
+    "2026-11-28T10:06:21Z"
+   ]
+  },
+  {
+   "unit": "e2:fugu_team:08",
+   "round": 0,
+   "call": 2,
+   "role": "verifier",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": "provider",
+   "seconds": 5.26,
+   "input_tokens": 17818,
+   "output_tokens": 236,
+   "parse": "parsed",
+   "unit_window_utc": [
+    "2026-11-28T09:55:14Z",
+    "2026-11-28T10:06:21Z"
+   ]
+  },
+  {
+   "unit": "e2:fugu_team:08",
+   "round": 1,
+   "call": 0,
+   "role": "thinker",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": "provider",
+   "seconds": 12.65,
+   "input_tokens": 42119,
+   "output_tokens": 858,
+   "parse": "failed_before_parse:truncated",
+   "unit_window_utc": [
+    "2026-11-28T09:55:14Z",
+    "2026-11-28T10:06:21Z"
+   ]
+  },
+  {
+   "unit": "e2:fugu_team:08",
+   "round": 2,
+   "call": 0,
+   "role": "thinker",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": "provider",
+   "seconds": 11.6,
+   "input_tokens": 42795,
+   "output_tokens": 834,
+   "parse": "failed_before_parse:truncated",
+   "unit_window_utc": [
+    "2026-11-28T09:55:14Z",
+    "2026-11-28T10:06:21Z"
+   ]
+  },
+  {
+   "unit": "e2:fugu_team:08",
+   "round": 3,
+   "call": 0,
+   "role": "thinker",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": null,
+   "seconds": 0,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "parse": "not_called:over_cap_precheck",
+   "unit_window_utc": [
+    "2026-11-28T09:55:14Z",
+    "2026-11-28T10:06:21Z"
+   ]
+  },
+  {
+   "unit": "e2:fugu_team:09",
+   "round": 0,
+   "call": 0,
+   "role": "thinker",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": "provider",
+   "seconds": 7.42,
+   "input_tokens": 16237,
+   "output_tokens": 312,
+   "parse": "parsed",
+   "unit_window_utc": [
+    "2026-11-28T13:12:46Z",
+    "2026-11-28T13:19:31Z"
+   ]
+  },
+  {
+   "unit": "e2:fugu_team:09",
+   "round": 0,
+   "call": 1,
+   "role": "worker",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": "provider",
+   "seconds": 6.76,
+   "input_tokens": 16529,
+   "output_tokens": 486,
+   "parse": "parsed",
+   "unit_window_utc": [
+    "2026-11-28T13:12:46Z",
+    "2026-11-28T13:19:31Z"
+   ]
+  },
+  {
+   "unit": "e2:fugu_team:09",
+   "round": 0,
+   "call": 2,
+   "role": "verifier",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": "provider",
+   "seconds": 6.95,
+   "input_tokens": 16328,
+   "output_tokens": 460,
+   "parse": "parsed",
+   "unit_window_utc": [
+    "2026-11-28T13:12:46Z",
+    "2026-11-28T13:19:31Z"
+   ]
+  },
+  {
+   "unit": "e2:fugu_team:09",
+   "round": 0,
+   "call": 3,
+   "role": "worker",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": "provider",
+   "seconds": 4.74,
+   "input_tokens": 16706,
+   "output_tokens": 91,
+   "parse": "parsed",
+   "unit_window_utc": [
+    "2026-11-28T13:12:46Z",
+    "2026-11-28T13:19:31Z"
+   ]
+  },
+  {
+   "unit": "e2:fugu_team:09",
+   "round": 1,
+   "call": 0,
+   "role": "thinker",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": "provider",
+   "seconds": 14.77,
+   "input_tokens": 40743,
+   "output_tokens": 859,
+   "parse": "failed_before_parse:truncated",
+   "unit_window_utc": [
+    "2026-11-28T13:12:46Z",
+    "2026-11-28T13:19:31Z"
+   ]
+  },
+  {
+   "unit": "e2:fugu_team:09",
+   "round": 2,
+   "call": 0,
+   "role": "thinker",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": "provider",
+   "seconds": 13.21,
+   "input_tokens": 40013,
+   "output_tokens": 806,
+   "parse": "failed_before_parse:truncated",
+   "unit_window_utc": [
+    "2026-11-28T13:12:46Z",
+    "2026-11-28T13:19:31Z"
+   ]
+  },
+  {
+   "unit": "e2:fugu_team:09",
+   "round": 3,
+   "call": 0,
+   "role": "thinker",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": null,
+   "seconds": 0,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "parse": "not_called:over_cap_precheck",
+   "unit_window_utc": [
+    "2026-11-28T13:12:46Z",
+    "2026-11-28T13:19:31Z"
+   ]
+  },
+  {
+   "unit": "e2:fugu_team:10",
+   "round": 0,
+   "call": 0,
+   "role": "thinker",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": "provider",
+   "seconds": 6.22,
+   "input_tokens": 17487,
+   "output_tokens": 336,
+   "parse": "parsed",
+   "unit_window_utc": [
+    "2026-11-28T15:13:25Z",
+    "2026-11-28T15:19:42Z"
+   ]
+  },
+  {
+   "unit": "e2:fugu_team:10",
+   "round": 0,
+   "call": 1,
+   "role": "worker",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": "provider",
+   "seconds": 4.94,
+   "input_tokens": 17805,
+   "output_tokens": 91,
+   "parse": "parsed",
+   "unit_window_utc": [
+    "2026-11-28T15:13:25Z",
+    "2026-11-28T15:19:42Z"
+   ]
+  },
+  {
+   "unit": "e2:fugu_team:10",
+   "round": 0,
+   "call": 2,
+   "role": "verifier",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": "provider",
+   "seconds": 5.73,
+   "input_tokens": 17588,
+   "output_tokens": 283,
+   "parse": "parsed",
+   "unit_window_utc": [
+    "2026-11-28T15:13:25Z",
+    "2026-11-28T15:19:42Z"
+   ]
+  },
+  {
+   "unit": "e2:fugu_team:10",
+   "round": 1,
+   "call": 0,
+   "role": "thinker",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": "provider",
+   "seconds": 5.96,
+   "input_tokens": 20917,
+   "output_tokens": 276,
+   "parse": "parsed",
+   "unit_window_utc": [
+    "2026-11-28T15:13:25Z",
+    "2026-11-28T15:19:42Z"
+   ]
+  },
+  {
+   "unit": "e2:fugu_team:10",
+   "round": 1,
+   "call": 1,
+   "role": "worker",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": "provider",
+   "seconds": 7.2,
+   "input_tokens": 17658,
+   "output_tokens": 419,
+   "parse": "parsed",
+   "unit_window_utc": [
+    "2026-11-28T15:13:25Z",
+    "2026-11-28T15:19:42Z"
+   ]
+  },
+  {
+   "unit": "e2:fugu_team:10",
+   "round": 1,
+   "call": 2,
+   "role": "verifier",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": "provider",
+   "seconds": 22.03,
+   "input_tokens": 63198,
+   "output_tokens": 1357,
+   "parse": "failed_before_parse:truncated",
+   "unit_window_utc": [
+    "2026-11-28T15:13:25Z",
+    "2026-11-28T15:19:42Z"
+   ]
+  },
+  {
+   "unit": "e2:fugu_team:10",
+   "round": 2,
+   "call": 0,
+   "role": "thinker",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": null,
+   "seconds": 0,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "parse": "not_called:over_cap_precheck",
+   "unit_window_utc": [
+    "2026-11-28T15:13:25Z",
+    "2026-11-28T15:19:42Z"
+   ]
+  },
+  {
+   "unit": "e2:fugu_team:10",
+   "round": 3,
+   "call": 0,
+   "role": "thinker",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": null,
+   "seconds": 0,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "parse": "not_called:over_cap_precheck",
+   "unit_window_utc": [
+    "2026-11-28T15:13:25Z",
+    "2026-11-28T15:19:42Z"
+   ]
+  },
+  {
+   "unit": "e2:fugu_team:11",
+   "round": 0,
+   "call": 0,
+   "role": "thinker",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": "provider",
+   "seconds": 6.16,
+   "input_tokens": 17257,
+   "output_tokens": 318,
+   "parse": "parsed",
+   "unit_window_utc": [
+    "2026-11-28T18:25:12Z",
+    "2026-11-28T18:35:37Z"
+   ]
+  },
+  {
+   "unit": "e2:fugu_team:11",
+   "round": 0,
+   "call": 1,
+   "role": "worker",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": "provider",
+   "seconds": 3.61,
+   "input_tokens": 17556,
+   "output_tokens": 91,
+   "parse": "parsed",
+   "unit_window_utc": [
+    "2026-11-28T18:25:12Z",
+    "2026-11-28T18:35:37Z"
+   ]
+  },
+  {
+   "unit": "e2:fugu_team:11",
+   "round": 0,
+   "call": 2,
+   "role": "verifier",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": "provider",
+   "seconds": 5.28,
+   "input_tokens": 17356,
+   "output_tokens": 261,
+   "parse": "parsed",
+   "unit_window_utc": [
+    "2026-11-28T18:25:12Z",
+    "2026-11-28T18:35:37Z"
+   ]
+  },
+  {
+   "unit": "e2:fugu_team:11",
+   "round": 1,
+   "call": 0,
+   "role": "thinker",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": "provider",
+   "seconds": 11.92,
+   "input_tokens": 41821,
+   "output_tokens": 879,
+   "parse": "failed_before_parse:truncated",
+   "unit_window_utc": [
+    "2026-11-28T18:25:12Z",
+    "2026-11-28T18:35:37Z"
+   ]
+  },
+  {
+   "unit": "e2:fugu_team:11",
+   "round": 2,
+   "call": 0,
+   "role": "thinker",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": "provider",
+   "seconds": 11.99,
+   "input_tokens": 41183,
+   "output_tokens": 833,
+   "parse": "failed_before_parse:truncated",
+   "unit_window_utc": [
+    "2026-11-28T18:25:12Z",
+    "2026-11-28T18:35:37Z"
+   ]
+  },
+  {
+   "unit": "e2:fugu_team:11",
+   "round": 3,
+   "call": 0,
+   "role": "thinker",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": null,
+   "seconds": 0,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "parse": "not_called:over_cap_precheck",
+   "unit_window_utc": [
+    "2026-11-28T18:25:12Z",
+    "2026-11-28T18:35:37Z"
+   ]
+  },
+  {
+   "unit": "e2:wsr_reader:00",
+   "round": 0,
+   "call": 0,
+   "role": "reader",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": "provider",
+   "seconds": 5.95,
+   "input_tokens": 16255,
+   "output_tokens": 366,
+   "parse": "parsed",
+   "unit_window_utc": [
+    "2026-11-24T02:15:29Z",
+    "2026-11-24T02:21:59Z"
+   ]
+  },
+  {
+   "unit": "e2:wsr_reader:00",
+   "round": 1,
+   "call": 0,
+   "role": "reader",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": "provider",
+   "seconds": 6.43,
+   "input_tokens": 18917,
+   "output_tokens": 536,
+   "parse": "unparseable",
+   "unit_window_utc": [
+    "2026-11-24T02:15:29Z",
+    "2026-11-24T02:21:59Z"
+   ]
+  },
+  {
+   "unit": "e2:wsr_reader:00",
+   "round": 2,
+   "call": 0,
+   "role": "reader",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": "provider",
+   "seconds": 6.98,
+   "input_tokens": 19067,
+   "output_tokens": 645,
+   "parse": "unparseable",
+   "unit_window_utc": [
+    "2026-11-24T02:15:29Z",
+    "2026-11-24T02:21:59Z"
+   ]
+  },
+  {
+   "unit": "e2:wsr_reader:00",
+   "round": 3,
+   "call": 0,
+   "role": "reader",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": "provider",
+   "seconds": 6.84,
+   "input_tokens": 19010,
+   "output_tokens": 643,
+   "parse": "unparseable",
+   "unit_window_utc": [
+    "2026-11-24T02:15:29Z",
+    "2026-11-24T02:21:59Z"
+   ]
+  },
+  {
+   "unit": "e2:wsr_reader:01",
+   "round": 0,
+   "call": 0,
+   "role": "reader",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": "provider",
+   "seconds": 6.23,
+   "input_tokens": 17103,
+   "output_tokens": 428,
+   "parse": "unparseable",
+   "unit_window_utc": [
+    "2026-11-24T04:10:25Z",
+    "2026-11-24T04:11:29Z"
+   ]
+  },
+  {
+   "unit": "e2:wsr_reader:01",
+   "round": 1,
+   "call": 0,
+   "role": "reader",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": "provider",
+   "seconds": 6.0,
+   "input_tokens": 17476,
+   "output_tokens": 495,
+   "parse": "unparseable",
+   "unit_window_utc": [
+    "2026-11-24T04:10:25Z",
+    "2026-11-24T04:11:29Z"
+   ]
+  },
+  {
+   "unit": "e2:wsr_reader:01",
+   "round": 2,
+   "call": 0,
+   "role": "reader",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": "provider",
+   "seconds": 5.29,
+   "input_tokens": 17441,
+   "output_tokens": 353,
+   "parse": "unparseable",
+   "unit_window_utc": [
+    "2026-11-24T04:10:25Z",
+    "2026-11-24T04:11:29Z"
+   ]
+  },
+  {
+   "unit": "e2:wsr_reader:01",
+   "round": 3,
+   "call": 0,
+   "role": "reader",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": "provider",
+   "seconds": 6.26,
+   "input_tokens": 17270,
+   "output_tokens": 431,
+   "parse": "unparseable",
+   "unit_window_utc": [
+    "2026-11-24T04:10:25Z",
+    "2026-11-24T04:11:29Z"
+   ]
+  },
+  {
+   "unit": "e2:wsr_reader:02",
+   "round": 0,
+   "call": 0,
+   "role": "reader",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": "provider",
+   "seconds": 5.83,
+   "input_tokens": 17569,
+   "output_tokens": 396,
+   "parse": "unparseable",
+   "unit_window_utc": [
+    "2026-11-24T09:00:10Z",
+    "2026-11-24T09:02:20Z"
+   ]
+  },
+  {
+   "unit": "e2:wsr_reader:02",
+   "round": 1,
+   "call": 0,
+   "role": "reader",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": "provider",
+   "seconds": 5.33,
+   "input_tokens": 17693,
+   "output_tokens": 367,
+   "parse": "unparseable",
+   "unit_window_utc": [
+    "2026-11-24T09:00:10Z",
+    "2026-11-24T09:02:20Z"
+   ]
+  },
+  {
+   "unit": "e2:wsr_reader:02",
+   "round": 2,
+   "call": 0,
+   "role": "reader",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": "provider",
+   "seconds": 5.26,
+   "input_tokens": 17815,
+   "output_tokens": 372,
+   "parse": "unparseable",
+   "unit_window_utc": [
+    "2026-11-24T09:00:10Z",
+    "2026-11-24T09:02:20Z"
+   ]
+  },
+  {
+   "unit": "e2:wsr_reader:02",
+   "round": 3,
+   "call": 0,
+   "role": "reader",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": "provider",
+   "seconds": 5.62,
+   "input_tokens": 17734,
+   "output_tokens": 402,
+   "parse": "unparseable",
+   "unit_window_utc": [
+    "2026-11-24T09:00:10Z",
+    "2026-11-24T09:02:20Z"
+   ]
+  },
+  {
+   "unit": "e2:wsr_reader:03",
+   "round": 0,
+   "call": 0,
+   "role": "reader",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": "provider",
+   "seconds": 5.25,
+   "input_tokens": 16541,
+   "output_tokens": 374,
+   "parse": "unparseable",
+   "unit_window_utc": [
+    "2026-11-24T17:00:42Z",
+    "2026-11-24T17:06:55Z"
+   ]
+  },
+  {
+   "unit": "e2:wsr_reader:03",
+   "round": 1,
+   "call": 0,
+   "role": "reader",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": "provider",
+   "seconds": 7.11,
+   "input_tokens": 16822,
+   "output_tokens": 564,
+   "parse": "unparseable",
+   "unit_window_utc": [
+    "2026-11-24T17:00:42Z",
+    "2026-11-24T17:06:55Z"
+   ]
+  },
+  {
+   "unit": "e2:wsr_reader:03",
+   "round": 2,
+   "call": 0,
+   "role": "reader",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": "provider",
+   "seconds": 6.97,
+   "input_tokens": 16401,
+   "output_tokens": 547,
+   "parse": "parsed",
+   "unit_window_utc": [
+    "2026-11-24T17:00:42Z",
+    "2026-11-24T17:06:55Z"
+   ]
+  },
+  {
+   "unit": "e2:wsr_reader:03",
+   "round": 3,
+   "call": 0,
+   "role": "reader",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": "provider",
+   "seconds": 7.54,
+   "input_tokens": 18928,
+   "output_tokens": 659,
+   "parse": "unparseable",
+   "unit_window_utc": [
+    "2026-11-24T17:00:42Z",
+    "2026-11-24T17:06:55Z"
+   ]
+  },
+  {
+   "unit": "e2:wsr_reader:04",
+   "round": 0,
+   "call": 0,
+   "role": "reader",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": "provider",
+   "seconds": 9.02,
+   "input_tokens": 17053,
+   "output_tokens": 736,
+   "parse": "unparseable",
+   "unit_window_utc": [
+    "2026-11-24T18:45:44Z",
+    "2026-11-24T18:46:57Z"
+   ]
+  },
+  {
+   "unit": "e2:wsr_reader:04",
+   "round": 1,
+   "call": 0,
+   "role": "reader",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": "provider",
+   "seconds": 8.22,
+   "input_tokens": 17101,
+   "output_tokens": 653,
+   "parse": "unparseable",
+   "unit_window_utc": [
+    "2026-11-24T18:45:44Z",
+    "2026-11-24T18:46:57Z"
+   ]
+  },
+  {
+   "unit": "e2:wsr_reader:04",
+   "round": 2,
+   "call": 0,
+   "role": "reader",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": "provider",
+   "seconds": 13.15,
+   "input_tokens": 35529,
+   "output_tokens": 1103,
+   "parse": "failed_before_parse:truncated",
+   "unit_window_utc": [
+    "2026-11-24T18:45:44Z",
+    "2026-11-24T18:46:57Z"
+   ]
+  },
+  {
+   "unit": "e2:wsr_reader:04",
+   "round": 3,
+   "call": 0,
+   "role": "reader",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": "provider",
+   "seconds": 7.74,
+   "input_tokens": 17234,
+   "output_tokens": 612,
+   "parse": "unparseable",
+   "unit_window_utc": [
+    "2026-11-24T18:45:44Z",
+    "2026-11-24T18:46:57Z"
+   ]
+  },
+  {
+   "unit": "e2:wsr_reader:05",
+   "round": 0,
+   "call": 0,
+   "role": "reader",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": "provider",
+   "seconds": 7.97,
+   "input_tokens": 18030,
+   "output_tokens": 723,
+   "parse": "parsed",
+   "unit_window_utc": [
+    "2026-11-28T01:19:18Z",
+    "2026-11-28T01:39:55Z"
+   ]
+  },
+  {
+   "unit": "e2:wsr_reader:05",
+   "round": 1,
+   "call": 0,
+   "role": "reader",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": "provider",
+   "seconds": 11.25,
+   "input_tokens": 21575,
+   "output_tokens": 1007,
+   "parse": "parsed",
+   "unit_window_utc": [
+    "2026-11-28T01:19:18Z",
+    "2026-11-28T01:39:55Z"
+   ]
+  },
+  {
+   "unit": "e2:wsr_reader:05",
+   "round": 2,
+   "call": 0,
+   "role": "reader",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": "provider",
+   "seconds": 14.33,
+   "input_tokens": 50935,
+   "output_tokens": 1139,
+   "parse": "failed_before_parse:truncated",
+   "unit_window_utc": [
+    "2026-11-28T01:19:18Z",
+    "2026-11-28T01:39:55Z"
+   ]
+  },
+  {
+   "unit": "e2:wsr_reader:05",
+   "round": 3,
+   "call": 0,
+   "role": "reader",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": "provider",
+   "seconds": 14.37,
+   "input_tokens": 49572,
+   "output_tokens": 1115,
+   "parse": "failed_before_parse:truncated",
+   "unit_window_utc": [
+    "2026-11-28T01:19:18Z",
+    "2026-11-28T01:39:55Z"
+   ]
+  },
+  {
+   "unit": "e2:wsr_reader:06",
+   "round": 0,
+   "call": 0,
+   "role": "reader",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": "provider",
+   "seconds": 8.28,
+   "input_tokens": 16533,
+   "output_tokens": 661,
+   "parse": "parsed",
+   "unit_window_utc": [
+    "2026-11-28T04:35:30Z",
+    "2026-11-28T04:47:22Z"
+   ]
+  },
+  {
+   "unit": "e2:wsr_reader:06",
+   "round": 1,
+   "call": 0,
+   "role": "reader",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": "provider",
+   "seconds": 10.67,
+   "input_tokens": 18936,
+   "output_tokens": 958,
+   "parse": "parsed",
+   "unit_window_utc": [
+    "2026-11-28T04:35:30Z",
+    "2026-11-28T04:47:22Z"
+   ]
+  },
+  {
+   "unit": "e2:wsr_reader:06",
+   "round": 2,
+   "call": 0,
+   "role": "reader",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": "provider",
+   "seconds": 21.14,
+   "input_tokens": 45020,
+   "output_tokens": 1958,
+   "parse": "failed_before_parse:truncated",
+   "unit_window_utc": [
+    "2026-11-28T04:35:30Z",
+    "2026-11-28T04:47:22Z"
+   ]
+  },
+  {
+   "unit": "e2:wsr_reader:06",
+   "round": 3,
+   "call": 0,
+   "role": "reader",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": "provider",
+   "seconds": 34.37,
+   "input_tokens": 89953,
+   "output_tokens": 3147,
+   "parse": "failed_before_parse:truncated",
+   "unit_window_utc": [
+    "2026-11-28T04:35:30Z",
+    "2026-11-28T04:47:22Z"
+   ]
+  },
+  {
+   "unit": "e2:wsr_reader:07",
+   "round": 0,
+   "call": 0,
+   "role": "reader",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": "provider",
+   "seconds": 6.7,
+   "input_tokens": 17532,
+   "output_tokens": 526,
+   "parse": "parsed",
+   "unit_window_utc": [
+    "2026-11-28T06:25:39Z",
+    "2026-11-28T06:50:31Z"
+   ]
+  },
+  {
+   "unit": "e2:wsr_reader:07",
+   "round": 1,
+   "call": 0,
+   "role": "reader",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": "provider",
+   "seconds": 5.97,
+   "input_tokens": 21338,
+   "output_tokens": 384,
+   "parse": "parsed",
+   "unit_window_utc": [
+    "2026-11-28T06:25:39Z",
+    "2026-11-28T06:50:31Z"
+   ]
+  },
+  {
+   "unit": "e2:wsr_reader:07",
+   "round": 2,
+   "call": 0,
+   "role": "reader",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": "provider",
+   "seconds": 7.95,
+   "input_tokens": 25906,
+   "output_tokens": 550,
+   "parse": "parsed",
+   "unit_window_utc": [
+    "2026-11-28T06:25:39Z",
+    "2026-11-28T06:50:31Z"
+   ]
+  },
+  {
+   "unit": "e2:wsr_reader:07",
+   "round": 3,
+   "call": 0,
+   "role": "reader",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": "provider",
+   "seconds": 6.92,
+   "input_tokens": 29746,
+   "output_tokens": 384,
+   "parse": "parsed",
+   "unit_window_utc": [
+    "2026-11-28T06:25:39Z",
+    "2026-11-28T06:50:31Z"
+   ]
+  },
+  {
+   "unit": "e2:wsr_reader:08",
+   "round": 0,
+   "call": 0,
+   "role": "reader",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": "provider",
+   "seconds": 7.97,
+   "input_tokens": 17802,
+   "output_tokens": 651,
+   "parse": "parsed",
+   "unit_window_utc": [
+    "2026-11-28T09:17:19Z",
+    "2026-11-28T09:53:58Z"
+   ]
+  },
+  {
+   "unit": "e2:wsr_reader:08",
+   "round": 1,
+   "call": 0,
+   "role": "reader",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": "provider",
+   "seconds": 8.59,
+   "input_tokens": 20823,
+   "output_tokens": 742,
+   "parse": "parsed",
+   "unit_window_utc": [
+    "2026-11-28T09:17:19Z",
+    "2026-11-28T09:53:58Z"
+   ]
+  },
+  {
+   "unit": "e2:wsr_reader:08",
+   "round": 2,
+   "call": 0,
+   "role": "reader",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": "provider",
+   "seconds": 10.0,
+   "input_tokens": 24319,
+   "output_tokens": 828,
+   "parse": "parsed",
+   "unit_window_utc": [
+    "2026-11-28T09:17:19Z",
+    "2026-11-28T09:53:58Z"
+   ]
+  },
+  {
+   "unit": "e2:wsr_reader:08",
+   "round": 3,
+   "call": 0,
+   "role": "reader",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": "provider",
+   "seconds": 10.3,
+   "input_tokens": 27092,
+   "output_tokens": 902,
+   "parse": "parsed",
+   "unit_window_utc": [
+    "2026-11-28T09:17:19Z",
+    "2026-11-28T09:53:58Z"
+   ]
+  },
+  {
+   "unit": "e2:wsr_reader:09",
+   "round": 0,
+   "call": 0,
+   "role": "reader",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": "provider",
+   "seconds": 8.12,
+   "input_tokens": 16320,
+   "output_tokens": 636,
+   "parse": "parsed",
+   "unit_window_utc": [
+    "2026-11-28T12:54:50Z",
+    "2026-11-28T13:11:58Z"
+   ]
+  },
+  {
+   "unit": "e2:wsr_reader:09",
+   "round": 1,
+   "call": 0,
+   "role": "reader",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": "provider",
+   "seconds": 9.62,
+   "input_tokens": 19927,
+   "output_tokens": 726,
+   "parse": "parsed",
+   "unit_window_utc": [
+    "2026-11-28T12:54:50Z",
+    "2026-11-28T13:11:58Z"
+   ]
+  },
+  {
+   "unit": "e2:wsr_reader:09",
+   "round": 2,
+   "call": 0,
+   "role": "reader",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": "provider",
+   "seconds": 14.81,
+   "input_tokens": 46340,
+   "output_tokens": 1139,
+   "parse": "failed_before_parse:truncated",
+   "unit_window_utc": [
+    "2026-11-28T12:54:50Z",
+    "2026-11-28T13:11:58Z"
+   ]
+  },
+  {
+   "unit": "e2:wsr_reader:09",
+   "round": 3,
+   "call": 0,
+   "role": "reader",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": "provider",
+   "seconds": 11.34,
+   "input_tokens": 23174,
+   "output_tokens": 885,
+   "parse": "parsed",
+   "unit_window_utc": [
+    "2026-11-28T12:54:50Z",
+    "2026-11-28T13:11:58Z"
+   ]
+  },
+  {
+   "unit": "e2:wsr_reader:10",
+   "round": 0,
+   "call": 0,
+   "role": "reader",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": "provider",
+   "seconds": 7.6,
+   "input_tokens": 17571,
+   "output_tokens": 552,
+   "parse": "parsed",
+   "unit_window_utc": [
+    "2026-11-28T14:49:28Z",
+    "2026-11-28T15:12:38Z"
+   ]
+  },
+  {
+   "unit": "e2:wsr_reader:10",
+   "round": 1,
+   "call": 0,
+   "role": "reader",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": "provider",
+   "seconds": 6.89,
+   "input_tokens": 21170,
+   "output_tokens": 442,
+   "parse": "parsed",
+   "unit_window_utc": [
+    "2026-11-28T14:49:28Z",
+    "2026-11-28T15:12:38Z"
+   ]
+  },
+  {
+   "unit": "e2:wsr_reader:10",
+   "round": 2,
+   "call": 0,
+   "role": "reader",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": "provider",
+   "seconds": 6.78,
+   "input_tokens": 24793,
+   "output_tokens": 420,
+   "parse": "parsed",
+   "unit_window_utc": [
+    "2026-11-28T14:49:28Z",
+    "2026-11-28T15:12:38Z"
+   ]
+  },
+  {
+   "unit": "e2:wsr_reader:10",
+   "round": 3,
+   "call": 0,
+   "role": "reader",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": "provider",
+   "seconds": 7.96,
+   "input_tokens": 28746,
+   "output_tokens": 589,
+   "parse": "parsed",
+   "unit_window_utc": [
+    "2026-11-28T14:49:28Z",
+    "2026-11-28T15:12:38Z"
+   ]
+  },
+  {
+   "unit": "e2:wsr_reader:11",
+   "round": 0,
+   "call": 0,
+   "role": "reader",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": "provider",
+   "seconds": 6.61,
+   "input_tokens": 17339,
+   "output_tokens": 464,
+   "parse": "parsed",
+   "unit_window_utc": [
+    "2026-11-28T17:53:52Z",
+    "2026-11-28T18:23:55Z"
+   ]
+  },
+  {
+   "unit": "e2:wsr_reader:11",
+   "round": 1,
+   "call": 0,
+   "role": "reader",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": "provider",
+   "seconds": 11.32,
+   "input_tokens": 21250,
+   "output_tokens": 938,
+   "parse": "parsed",
+   "unit_window_utc": [
+    "2026-11-28T17:53:52Z",
+    "2026-11-28T18:23:55Z"
+   ]
+  },
+  {
+   "unit": "e2:wsr_reader:11",
+   "round": 2,
+   "call": 0,
+   "role": "reader",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": "provider",
+   "seconds": 15.15,
+   "input_tokens": 52511,
+   "output_tokens": 1129,
+   "parse": "failed_before_parse:truncated",
+   "unit_window_utc": [
+    "2026-11-28T17:53:52Z",
+    "2026-11-28T18:23:55Z"
+   ]
+  },
+  {
+   "unit": "e2:wsr_reader:11",
+   "round": 3,
+   "call": 0,
+   "role": "reader",
+   "provider": "claude",
+   "model_string_logged": "claude-opus-5-5",
+   "usage_source": "provider",
+   "seconds": 11.07,
+   "input_tokens": 25818,
+   "output_tokens": 896,
+   "parse": "parsed",
+   "unit_window_utc": [
+    "2026-11-28T17:53:52Z",
+    "2026-11-28T18:23:55Z"
+   ]
+  }
+ ],
+ "models_logged": [
+  "claude-opus-5-5"
+ ],
+ "providers_logged": [
+  "claude"
+ ]
+}
